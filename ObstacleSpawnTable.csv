@@ -1,0 +1,4 @@
+﻿,ObstacleName,ObstacleClass,SpawnChance
+PatrolObstacle,PatrolObstacle,/Script/Engine.Blueprint'/Game/BluePrints/BP_PatrolObstacle.BP_PatrolObstacle_C',33.3
+FallingObstacle,FallingObstacle,/Script/Engine.Blueprint'/Game/BluePrints/BP_FallingObstacle.BP_FallingObstacle_C',33.3
+RotatingLaunchObstacle,RotatingLaunchObstacle,/Script/Engine.Blueprint'/Game/BluePrints/BP_RotatingLaunchObstacle.BP_RotatingLaunchObstacle_C',33.3
